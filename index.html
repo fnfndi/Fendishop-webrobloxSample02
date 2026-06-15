@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBX ELITE MARKET</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#050816;
+    color:white;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(5,8,22,.75),rgba(5,8,22,.9)),
+    url('https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1600');
+    background-size:cover;
+    background-position:center;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:800;
+    color:#00e5ff;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero-content{
+    text-align:center;
+    margin-top:120px;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:70px;
+    font-weight:800;
+    line-height:1.1;
+}
+
+.hero-content span{
+    color:#00e5ff;
+}
+
+.hero-content p{
+    margin-top:20px;
+    color:#cbd5e1;
+    font-size:18px;
+}
+
+.hero-buttons{
+    margin-top:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:12px;
+    margin:10px;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:#00e5ff;
+    color:black;
+}
+
+.btn-secondary{
+    border:2px solid #00e5ff;
+    color:#00e5ff;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:70px;
+    flex-wrap:wrap;
+}
+
+.stat-box{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(10px);
+    padding:20px 40px;
+    border-radius:15px;
+}
+
+.stat-box h2{
+    color:#00e5ff;
+}
+
+/* PROMO */
+
+.promo{
+    background:linear-gradient(90deg,#00e5ff,#4f46e5);
+    text-align:center;
+    padding:18px;
+    font-weight:700;
+    color:black;
+}
+
+/* SECTION */
+
+.section{
+    padding:80px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.title span{
+    color:#00e5ff;
+}
+
+/* KATALOG */
+
+.catalog{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#111827;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.3s;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(0,229,255,.3);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.badge{
+    display:inline-block;
+    background:#00e5ff;
+    color:black;
+    padding:6px 12px;
+    border-radius:50px;
+    font-size:12px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.price{
+    font-size:28px;
+    color:#00e676;
+    font-weight:700;
+    margin:15px 0;
+}
+
+.buy{
+    display:block;
+    text-align:center;
+    background:#00e5ff;
+    color:black;
+    text-decoration:none;
+    padding:12px;
+    border-radius:10px;
+    font-weight:700;
+}
+
+/* TRUST */
+
+.trust{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.trust-box{
+    background:#111827;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+    background:#020617;
+    padding:60px 8%;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:40px;
+}
+
+.footer-grid h3{
+    margin-bottom:15px;
+    color:#00e5ff;
+}
+
+.social a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin-bottom:10px;
+}
+
+.disclaimer{
+    margin-top:50px;
+    background:#111827;
+    padding:25px;
+    border-radius:15px;
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.copy{
+    text-align:center;
+    margin-top:25px;
+    color:#94a3b8;
+}
+
+</style>
+</head>
+<body>
+
+<div class="hero">
+
+<nav class="navbar">
+    <div class="logo">RBX ELITE</div>
+
+    <ul class="nav-links">
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Akun Sultan</a></li>
+        <li><a href="#">Limited</a></li>
+        <li><a href="#">OG</a></li>
+        <li><a href="#">Kontak</a></li>
+    </ul>
+</nav>
+
+<div class="hero-content">
+
+<h1>
+MARKETPLACE<br>
+<span>AKUN ROBLOX PREMIUM</span>
+</h1>
+
+<p>
+Akun Sultan • Limited Item • Rare Inventory • Fast Delivery • Trusted Seller
+</p>
+
+<div class="hero-buttons">
+    <a href="#" class="btn btn-primary">BELI SEKARANG</a>
+    <a href="#" class="btn btn-secondary">LIHAT KATALOG</a>
+</div>
+
+<div class="stats">
+
+<div class="stat-box">
+<h2>3.250+</h2>
+<p>Transaksi</p>
+</div>
+
+<div class="stat-box">
+<h2>1.850+</h2>
+<p>Pelanggan</p>
+</div>
+
+<div class="stat-box">
+<h2>99%</h2>
+<p>Kepuasan</p>
+</div>
+
+</div>
+
+</div>
+</div>
+
+<div class="promo">
+🔥 PROMO FLASH SALE • DISKON HINGGA 35% • BERAKHIR DALAM 04:12:33 🔥
+</div>
+
+<section class="section">
+
+<h2 class="title">
+Katalog <span>Terlaris</span>
+</h2>
+
+<div class="catalog">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1000">
+<div class="card-content">
+<div class="badge">BEST SELLER</div>
+<h3>Akun Sultan Max Inventory</h3>
+<p>150+ Item Premium • 20 Gamepass</p>
+<div class="price">Rp 4.899.000</div>
+<a href="#" class="buy">BELI SEKARANG</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1000">
+<div class="card-content">
+<div class="badge">LIMITED</div>
+<h3>Akun Rare Limited</h3>
+<p>Koleksi Item Langka & Eksklusif</p>
+<div class="price">Rp 6.450.000</div>
+<a href="#" class="buy">BELI SEKARANG</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1000">
+<div class="card-content">
+<div class="badge">OG ACCOUNT</div>
+<h3>Akun Tahun 2016</h3>
+<p>Badge Lama & Riwayat Langka</p>
+<div class="price">Rp 7.250.000</div>
+<a href="#" class="buy">BELI SEKARANG</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580327344181-c1163234e5a0?w=1000">
+<div class="card-content">
+<div class="badge">PREMIUM</div>
+<h3>Akun Rich Robux</h3>
+<p>Inventory Premium Lengkap</p>
+<div class="price">Rp 2.799.000</div>
+<a href="#" class="buy">BELI SEKARANG</a>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">
+Kenapa Memilih <span>Kami?</span>
+</h2>
+
+<div class="trust">
+
+<div class="trust-box">
+<h3>⚡ Instant Delivery</h3>
+<p>Akun dikirim dalam hitungan menit setelah pembayaran.</p>
+</div>
+
+<div class="trust-box">
+<h3>🛡 Aman & Terpercaya</h3>
+<p>Verifikasi data sebelum transaksi dilakukan.</p>
+</div>
+
+<div class="trust-box">
+<h3>💬 Support 24/7</h3>
+<p>Admin siap membantu kapan saja.</p>
+</div>
+
+<div class="trust-box">
+<h3>🏆 Premium Seller</h3>
+<p>Ribuan transaksi berhasil setiap bulan.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h3>Tentang Kami</h3>
+<p>
+Marketplace digital untuk koleksi akun Roblox premium,
+limited dan rare inventory.
+</p>
+</div>
+
+<div>
+<h3>Kategori</h3>
+<p>Akun Sultan</p>
+<p>Akun Limited</p>
+<p>Akun OG</p>
+<p>Akun Premium</p>
+</div>
+
+<div>
+<h3>Social Media</h3>
+
+<div class="social">
+<a href="#">📷 Instagram</a>
+<a href="#">📘 Facebook</a>
+<a href="#">🎮 Discord</a>
+<a href="#">💬 WhatsApp</a>
+</div>
+
+</div>
+
+</div>
+
+<div class="disclaimer">
+<b>DISCLAIMER:</b><br><br>
+
+Website ini merupakan katalog digital yang menampilkan produk akun game yang tersedia dari penjual independen. Seluruh informasi produk, harga, dan ketersediaan dapat berubah sewaktu-waktu. Pembeli disarankan melakukan verifikasi data produk sebelum melakukan transaksi. Nama, logo, dan aset Roblox merupakan milik pemegang hak terkait. Website ini tidak berafiliasi, disponsori, maupun didukung secara resmi oleh Roblox Corporation.
+</div>
+
+<div class="copy">
+© 2026 RBX ELITE MARKET • ALL RIGHTS RESERVED
+</div>
+
+</footer>
+
+</body>
+</html>
